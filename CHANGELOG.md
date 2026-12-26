@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.5](https://github.com/RevoTale/blog/compare/v1.0.4...v1.0.5) (2026-12-26)
+
+
+### Bug Fixes
+
+* **devcontainer:** resolve imgproxy and use its official image ([#63](https://github.com/RevoTale/blog/issues/63)) ([2c5975c](https://github.com/RevoTale/blog/commit/2c5975cd9e5454c981e1954e6d7fb32a14140a08))
+
 ## [1.0.4](https://github.com/RevoTale/blog/compare/v1.0.3...v1.0.4) (2026-08-27)
 
 
